@@ -1,0 +1,8 @@
+{
+  "name": "AI Mastery Course",
+  "description": "Beginner-friendly AI learning course, visual video lessons, research radar, glossary, and live AI tutor",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

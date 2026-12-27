@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">AI Mastery Course</string>
+    <string name="nav_course">Course</string>
+    <string name="nav_videos">Videos</string>
+    <string name="nav_research">Research</string>
+    <string name="nav_glossary">Glossary</string>
+    <string name="nav_tutor">Tutor</string>
+    <string name="course_hero_title">Master AI with Clarity and Skill</string>
+    <string name="course_hero_subtitle">A practical path from your first idea to real projects and value.</string>
+    <string name="continue_learning">Continue Reading</string>
+    <string name="start_learning">Start Your Journey</string>
+    <string name="lesson_completed">Completed</string>
+    <string name="mark_completed">Mark Lesson Complete</string>
+    <string name="already_completed">Lesson Completed</string>
+    <string name="try_with_tutor">Discuss With Tutor</string>
+    <string name="simplify_with_ai">Explain Even Simpler</string>
+    <string name="research_hero_title">Research &amp; Ideas Radar</string>
+    <string name="research_hero_subtitle">Today\'s biggest AI breakthroughs explained in plain English—sharp, grounded, and free of hype</string>
+    <string name="simplify_paper_title">Read Any Paper or News in Plain English</string>
+    <string name="simplify_paper_hint">Type or paste a study title, new term, or tech headline...</string>
+    <string name="analyze_button">Break It Down Simply</string>
+    <string name="glossary_title">Plain-English AI Glossary</string>
+    <string name="glossary_search_hint">Search a term (e.g., RAG, token, agent...)</string>
+    <string name="tutor_title">AI Tutor &amp; Companion</string>
+    <string name="tutor_subtitle">Ask any question or attach a photo for clear, thoughtful guidance</string>
+    <string name="tutor_input_hint">Ask anything about AI in plain English...</string>
+    <string name="new_chat">New Chat</string>
+    <string name="attach_image">Attach image</string>
+    <string name="remove_image">Remove image</string>
+    <string name="send_message">Send</string>
+    <string name="copy_text">Copy</string>
+    <string name="copied_feedback">Copied</string>
+    <string name="share_text">Share</string>
+    <string name="back">Back</string>
+</resources>
